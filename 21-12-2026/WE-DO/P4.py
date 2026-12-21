@@ -1,0 +1,5 @@
+filehandle=open("students.txt","w")
+filehandle.write("Arul\n")
+filehandle.write("Kumar\n")
+filehandle.write("Ravi\n")
+filehandle.close()
